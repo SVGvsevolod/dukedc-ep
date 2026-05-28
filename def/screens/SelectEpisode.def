@@ -1,0 +1,68 @@
+def Screens {
+	def SelectEpisode : Screen {
+		def SelectEpisode : Widgets.Group {
+			def children {
+				def Background : Widgets.Image {
+					size: "1280.000000 720.000000";
+					editorFlags: "locked";
+					image: "UI/MenuBG.tga";
+				};
+				def twinkleLights : WidgetTemplates.backgroundLightsAnim {
+					pos: "6.000000 128.000000";
+				};
+				def title : Widgets.Label {
+					pos: "210.000000 69.000000";
+					size: "860.000000 75.000000";
+					color: "0.941176 0.552941 0.050980 1.000000";
+					text: "#SelectEpisode";
+					textAlignHoriz: "center";
+					dropShadow: "1";
+					font: "Duke_Font_50pt";
+				};
+				def Episode1Button : WidgetTemplates.MainMenuButton {
+					pos: "415.000000 198.000000";
+					labelText: "#Episode1Name";
+					commandsToExecute: "selectEpisode 0; gui_navforward LevelSelect";
+				};
+				def Episode2Button : WidgetTemplates.MainMenuButton {
+					pos: "415.000000 248.000000";
+					labelText: "#Episode2Name";
+					commandsToExecute: "selectEpisode 1; gui_navforward LevelSelect";
+				};
+				def Episode3Button : WidgetTemplates.MainMenuButton {
+					pos: "415.000000 298.000000";
+					labelText: "#Episode3Name";
+					commandsToExecute: "selectEpisode 2; gui_navforward LevelSelect";
+				};
+				def Episode4Button : WidgetTemplates.MainMenuButton {
+					pos: "415.000000 348.000000";
+					labelText: "#Episode4Name";
+					commandsToExecute: "selectEpisode 3; gui_navforward LevelSelect";
+				};
+				def Episode5Button : WidgetTemplates.MainMenuButton {
+					pos: "415.000000 398.000000";
+					labelText: "#Episode5Name";
+					commandsToExecute: "selectEpisode 4; gui_navforward LevelSelect";
+				};
+				def Episode6Button : WidgetTemplates.MainMenuButton {
+					pos: "415.000000 448.000000";
+					labelText: "#DukeDC";
+					commandsToExecute: "selectEpisode 6; gui_navforward LevelSelect";
+				};
+				def InputBack : WidgetTemplates.Duke_InputBack {
+					pos: "210.000000 610.000000";
+				};
+				def InputSelect : WidgetTemplates.Duke_InputDisplay {
+					pos: "1039.000000 610.000000";
+					keyboardImage: "UI/ControllerIcons/PC/EnterReturn.tga";
+					gamepadButtonImage: "UI/ControllerIcons/XBoxOne/A.tga";
+					gamepadButtonImagePS4: "UI/ControllerIcons/PS4/X.tga";
+					side: "Left";
+					leftSideLabel: "#Select";
+				};
+			};
+		};
+		def WidgetTemplates {
+		};
+	};
+};

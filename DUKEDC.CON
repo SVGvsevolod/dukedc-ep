@@ -1,0 +1,15 @@
+definevolumename 6 #DukeDC
+
+definelevelname 6 0 ../../workshop/content/434050/792844872/DUKEDC1.MAP 02:54 01:02 #DCL1
+definelevelname 6 1 ../../workshop/content/434050/797656714/DUKEDC2.MAP 03:55 00:59 #DCL2
+definelevelname 6 2 ../../workshop/content/434050/847171963/dukedc3.map 03:32 01:49 #DCL3
+definelevelname 6 3 ../../workshop/content/434050/1117458464/DUKEDC4.map 23:15 06:46 #DCL4
+definelevelname 6 4 ../../workshop/content/434050/1121883806/DUKEDC5.MAP 03:26 00:44 #DCL5
+definelevelname 6 5 ../../workshop/content/434050/1189179218/DUKEDC6.MAP 03:51 01:47 #DCL6
+definelevelname 6 6 ../../workshop/content/434050/1197265537/DUKEDC7.MAP 03:00 01:21 #DCL7
+definelevelname 6 7 ../../workshop/content/434050/1357780370/DUKEDC8.MAP 06:15 03:09 #DCL8
+definelevelname 6 8 ../../workshop/content/434050/1609924840/DUKEDC9.MAP 02:38 01:17 #DCL9
+definelevelname 6 9 maps/DUKEDCSL.MAP 16:45 05:10 #DCL10
+
+music 7 inhiding.ogg FATCMDR.ogg NAMES.ogg subway.ogg invader.ogg gotham.ogg
+        233c.ogg lordofla.ogg urban.ogg spook.ogg
